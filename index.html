@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>person card</title>
+</head>
+<style>
+    *{
+        margin: 0;
+    }
+    body{
+        background-color: rgb(234, 250, 236);
+        align-items: center;
+        display: flex;
+        flex-direction: column;
+    }
+    main{
+        height: 100vh;
+        width: 80%;
+        /* background-color: rgb(205, 245, 255); */
+    }
+    .container{
+        width: 100%;
+        display: flex;
+        justify-content: space-around;
+        column-gap: 50px;
+    }
+    .child{
+        width: 50%;
+        height: 200px;
+        background-color: rgba(136, 218, 218, 0.315);
+        border-radius: 6px;
+        margin-top: 20px;
+    }
+    h3{
+        padding: 10px;
+        color: rgb(0, 0, 0);   
+    }
+    p{
+        padding: 20px;
+        text-align: justify;
+        color: rgb(0, 0, 0);
+    }
+
+     .child{
+        display: flex;
+        flex-direction: column;
+        row-gap: 5px;
+        box-shadow: 0 7px 15px rgba(0, 0, 0, 0.25);
+        border: 1px solid rgba(0, 0, 0, 0.164);
+    }
+    .row{
+        width: 100%;
+        /* background-color:greenyellow; */
+    }
+    @media (max-width: 768px){
+        .container{
+            flex-direction: column;
+            row-gap: 5px;
+        }
+        .child{
+            width: 100%;
+        }
+    }
+
+</style>
+
+<body>
+   <main>
+    <div class="container">
+        <div class="child">
+        <div class="row row_1" style="height: 40px;">
+        <h3>sepehr</h3>
+        </div>
+
+        <div class="row row_2" style="height: 100px;">
+        <p>17 years old from tehran , football player & body builder  </p>
+        </div>
+
+        <div class="row row_3" style="height: 50px;">
+            <p>card 1</p>
+        </div>
+
+        </div>
+       
+        <div class="child">
+        <div class="row row_1" style="height: 40px;">
+        <h3>iliya</h3>
+        </div>
+
+        <div class="row row_2" style="height: 100px;">
+        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Aut a tempora ipsa veritatis officia laudantium officiis, quae velit, esse enim eius provident architecto exercitationem fuga molestias voluptate. Consequatur, dignissimos magnam.</p>
+        </div>
+
+        <div class="row row_3" style="height: 50px;">
+            <p>card 2</p>
+        </div>
+
+        </div>
+
+    </div>
+
+
+   </main> 
+</body>
+</html>
